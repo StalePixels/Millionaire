@@ -6,6 +6,16 @@ It plays your own copy of the original. The texts, the letters and the loading s
 
 <img src="docs/screenshots/title.png" width="320" height="256" alt="The title: a red telephone rings between piles of money"> <img src="docs/screenshots/harry.png" width="320" height="256" alt="Honest Harry opens his coat, with tapes inside, and makes an offer"> <img src="docs/screenshots/manor.png" width="320" height="256" alt="Software Inc. in the old manor house">
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Millionaire Enhancer](https://spun.nextbestnetwork.com/catalogue/uhtnd5). On a Next with SPUN:
+
+```
+.spun get uhtnd5
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/uhtnd5/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/millionaire](https://www.stalepixels.com/dev/spooge/millionaire/).
+
 ## What you need
 
 - A ZX Spectrum Next, with 1 MB or 2 MB.
