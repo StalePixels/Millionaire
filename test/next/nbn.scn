@@ -1,0 +1,9 @@
+# The tape is not on the card: the program downloads it from the NBN server, at real speed.
+put $MILL/build/$MILL_BUILD/Millionaire.nex /MILL/MILL.NEX
+autostart CD "/MILL"
+autostart .nexload MILL.NEX
+map $MILL/build/$MILL_BUILD/tmp/Millionaire.map
+steps
+limit 150
+wait var _scene_shown 80
+snap title

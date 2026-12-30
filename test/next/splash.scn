@@ -1,0 +1,23 @@
+# The splash at the start runs to its end by itself, and then the title comes.
+put $MILL/build/$MILL_BUILD/Millionaire.nex /MILL/MILL.NEX
+put $MILL/build/next/tape.tzx /MILL/TAPE.TZX
+autostart CD "/MILL"
+autostart MOVE "TAPE.TZX" TO "Millionaire (Currys).tzx"
+autostart .nexload MILL.NEX
+no-network
+mame -nothrottle
+map $MILL/build/$MILL_BUILD/tmp/Millionaire.map
+steps
+limit 40
+# now, at the start of bank 22, counts 1/300 s. NextZXOS has sprites on too, so first off
+wait nextreg 15 00 01
+wait nextreg 15 01 01
+wait word 22:0x0000 <= 200
+wait word 22:0x0000 >= 780
+snap splash
+wait nextreg 15 00 01
+# the loading screen is on Layer 2
+wait nextreg 69 80 80
+snap loading
+wait var _scene_shown 80
+snap title

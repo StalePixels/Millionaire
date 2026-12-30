@@ -1,0 +1,37 @@
+# Every sound but those of the million: the bell, a key, 20 points missed, a month, a deal
+# with Harry, and the end. With seed 2 and 500 pounds.
+put $MILL/build/$MILL_BUILD/Millionaire.nex /MILL/MILL.NEX
+put $MILL/build/next/tape.tzx /MILL/TAPE.TZX
+autostart CD "/MILL"
+autostart MOVE "TAPE.TZX" TO "Millionaire (Currys).tzx"
+autostart .nexload MILL.NEX
+no-network
+mame -nothrottle
+map $MILL/build/$MILL_BUILD/tmp/Millionaire.map
+steps
+limit 40
+wait var _scene_shown 81
+type {ENTER}
+wait var _scene_shown 82
+type n
+wait var _scene_shown 84
+type 888
+wait var _quality+2 08
+type 8
+wait var _show_what 05
+wait var _scene_shown 84
+type 5555
+wait var _scene_shown 86
+type n
+wait var _scene_shown 89
+type {ENTER}
+wait var _scene_shown 8A
+type {ENTER}
+wait var _scene_shown 8D
+type {ENTER}
+wait var _scene_shown 8E
+type 2
+wait var _scene_shown 8F
+type y
+wait var _scene_shown 95
+wait var _scene_shown 96

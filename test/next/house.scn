@@ -1,0 +1,77 @@
+# A rich company: the house and the news of the first months. run.sh gives the money at the start.
+put $MILL/build/$MILL_BUILD/Millionaire.nex /MILL/MILL.NEX
+put $MILL/build/next/tape.tzx /MILL/TAPE.TZX
+autostart CD "/MILL"
+autostart MOVE "TAPE.TZX" TO "Millionaire (Currys).tzx"
+autostart .nexload MILL.NEX
+no-network
+mame -nothrottle
+map $MILL/build/$MILL_BUILD/tmp/Millionaire.map
+steps
+limit 25
+wait var _scene_shown 80
+type {ENTER}
+wait var _scene_shown 81
+type {ENTER}
+wait var _scene_shown 82
+type n
+wait var _scene_shown 84
+type 5555
+wait var _scene_shown 86
+type n
+wait var _scene_shown 88
+wait var _scene_ticks 40 ??
+snap house
+type {ENTER}
+wait var _scene_shown 89
+type {ENTER}
+wait var _scene_shown 8A
+type {ENTER}
+wait var _scene_shown 8D
+ready
+snap news1
+type {ENTER}
+wait var _scene_shown 8E
+type 1
+wait var _scene_shown 91
+type {ENTER}
+wait var _scene_shown 92
+type 0
+wait var _scene_shown 93
+type 0
+wait var _scene_shown 88
+type {ENTER}
+wait var _scene_shown 89
+type {ENTER}
+wait var _scene_shown 8A
+type {ENTER}
+wait var _scene_shown 8D
+ready
+snap news2
+type {ENTER}
+wait var _scene_shown 8E
+type 1
+wait var _scene_shown 91
+type {ENTER}
+wait var _scene_shown 92
+type 0
+wait var _scene_shown 93
+type 0
+wait var _scene_shown 88
+type {ENTER}
+wait var _scene_shown 89
+type {ENTER}
+wait var _scene_shown 8A
+type {ENTER}
+wait var _scene_shown 8D
+ready
+snap news3
+type {ENTER}
+wait var _scene_shown 8E
+type 1
+wait var _scene_shown 91
+type {ENTER}
+wait var _scene_shown 92
+type 0
+wait var _scene_shown 93
+type 0

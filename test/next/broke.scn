@@ -1,0 +1,41 @@
+# A rich company: too much for Harry: the end of the money. run.sh gives the money at the start.
+put $MILL/build/$MILL_BUILD/Millionaire.nex /MILL/MILL.NEX
+put $MILL/build/next/tape.tzx /MILL/TAPE.TZX
+autostart CD "/MILL"
+autostart MOVE "TAPE.TZX" TO "Millionaire (Currys).tzx"
+autostart .nexload MILL.NEX
+no-network
+mame -nothrottle
+map $MILL/build/$MILL_BUILD/tmp/Millionaire.map
+steps
+limit 25
+wait var _scene_shown 80
+type {ENTER}
+wait var _scene_shown 81
+type {ENTER}
+wait var _scene_shown 82
+type n
+wait var _scene_shown 84
+type 5555
+wait var _scene_shown 86
+type n
+wait var _scene_shown 88
+wait var _scene_ticks 40 ??
+snap house
+type {ENTER}
+wait var _scene_shown 89
+type {ENTER}
+wait var _scene_shown 8A
+type {ENTER}
+wait var _scene_shown 8D
+type {ENTER}
+wait var _scene_shown 8E
+type 1
+wait var _scene_shown 91
+type 5
+wait var _scene_shown 95
+snap bankrupt
+type {ENTER}
+wait var _scene_shown 96
+ready
+snap score

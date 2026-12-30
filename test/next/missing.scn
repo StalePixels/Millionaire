@@ -1,0 +1,12 @@
+# The tape is not on the card and there is no network: the start-up says so.
+put $MILL/build/$MILL_BUILD/Millionaire.nex /MILL/MILL.NEX
+autostart CD "/MILL"
+autostart .nexload MILL.NEX
+no-network
+mame -nothrottle
+mame -rs232_esp ""
+steps
+limit 60
+# ENTER, with Retry after it
+wait tiles 20 14 45 ?? 4E ?? 54 ?? 45 ?? 52 ??
+snap missing

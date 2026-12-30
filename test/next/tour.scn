@@ -1,0 +1,122 @@
+# The screens of a game, from the title to the end of the first month and the score, with
+# a snapshot of each. MILL: the folder of the project. MILL_BUILD: debug or release.
+# build/next/tape.tzx: a copy of the original, because put takes no spaces.
+put $MILL/build/$MILL_BUILD/Millionaire.nex /MILL/MILL.NEX
+put $MILL/build/next/tape.tzx /MILL/TAPE.TZX
+autostart CD "/MILL"
+autostart MOVE "TAPE.TZX" TO "Millionaire (Currys).tzx"
+autostart .nexload MILL.NEX
+no-network
+mame -nothrottle
+map $MILL/build/$MILL_BUILD/tmp/Millionaire.map
+steps
+limit 25
+wait var _scene_shown 80
+wait var _scene_ticks 06 ??
+snap title
+type {ENTER}
+wait var _scene_shown 81
+ready
+snap intro
+type {ENTER}
+wait var _scene_shown 82
+ready
+snap kind
+type y
+wait var _scene_shown 83
+ready
+snap kinds
+type 6
+wait var _scene_shown 84
+type 5555
+wait var _scene_shown 86
+ready
+snap sell
+type y
+wait var _scene_shown 87
+ready
+snap offers
+type 0
+wait var _scene_shown 88
+wait var _scene_ticks 80 ??
+snap house
+type {ENTER}
+wait var _scene_shown 89
+ready
+snap company
+type {ENTER}
+wait var _scene_shown 8A
+ready
+snap chart
+type {ENTER}
+wait var _scene_shown 8D
+ready
+snap news
+type {ENTER}
+wait var _scene_shown 8E
+ready
+snap work
+type 2
+wait var _scene_shown 8F
+ready
+snap harry
+type n
+wait var _scene_shown 91
+ready
+snap ideas
+type 4
+wait var _scene_shown 92
+ready
+snap adverts
+type 0
+wait var _scene_shown 93
+ready
+snap pence
+type 3
+wait var _scene_shown 94
+ready
+snap copies
+type 1
+wait var _scene_shown 88
+type {ENTER}
+wait var _scene_shown 89
+ready
+snap company2
+type {ENTER}
+wait var _scene_shown 8A
+ready
+snap chart2
+type {ENTER}
+wait var _scene_shown 8D
+type {ENTER}
+wait var _scene_shown 8E
+type 5
+wait var _scene_shown 8B
+ready
+snap loans
+type y
+wait var _scene_shown 91
+type {ENTER}
+wait var _scene_shown 92
+type 00
+wait var _scene_shown 88
+type {ENTER}
+wait var _scene_shown 89
+type {ENTER}
+wait var _scene_shown 8A
+type {ENTER}
+wait var _scene_shown 8B
+ready
+snap loans2
+type y
+wait var _scene_shown 8D
+type {ENTER}
+wait var _scene_shown 8E
+type 6
+wait var _scene_shown 96
+ready
+snap score
+type {ENTER}
+wait var _phone_ring 01
+wait var _scene_ticks 06 ??
+snap phone
